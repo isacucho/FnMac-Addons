@@ -19,6 +19,16 @@
       "kind": "dylib",
       "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacBypass/FnMacBypass-V44.10.2.zip",
       "sha256": "b7c769f415edc83486abaf041f691ba7718b5d56af3e97d3d057c3fca43fe577"
+    },
+    {
+      "id": "FnMacKBM",
+      "name": "FnMac Native KBM",
+      "version": "5.0.0",
+	  "authors": ["Ammar", "Isacucho"],
+      "description":  "Adds native KBM functionality to Fortnite.",
+      "kind": "both",
+      "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacKBM/FnMacKBM.zip",
+      "sha256": "7cc83eca44b276e00c468ee55fad539eee69918e5a71f16cf53cc47efee4f34e"
     }
   ]
 }
