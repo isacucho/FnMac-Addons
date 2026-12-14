@@ -1,0 +1,22 @@
+{
+  "tweaks": [
+    {
+      "id": "FnMacCrashFix",
+      "name": "FnMac Crash Fix",
+      "version": "1.0.0",
+      "authors": ["xnetcat", "Isacucho"],
+      "kind": "dylib",
+      "downloadURL": "",
+      "sha256": "21ed55d162895584bed0f1a7793490b38aa7f54fe6584b8bdc82df2922f7fe52",
+    },
+    {
+      "id": "FnMacBypass",
+      "name": "FnMac Bypass",
+      "version": "1.0.0",
+    "authors": ["AlexGRDev"],
+      "kind": "dylib",
+      "downloadURL": "",
+      "sha256": "b7c769f415edc83486abaf041f691ba7718b5d56af3e97d3d057c3fca43fe577"
+    }
+  ]
+}
