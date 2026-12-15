@@ -8,7 +8,8 @@
       "description":  "Fixes launch crashes when running Fortnite on MacOS > 26.4.",
       "kind": "dylib",
       "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacCrashFix/FnMacCrashFix.zip",
-      "sha256": "21ed55d162895584bed0f1a7793490b38aa7f54fe6584b8bdc82df2922f7fe52"
+      "sha256": "21ed55d162895584bed0f1a7793490b38aa7f54fe6584b8bdc82df2922f7fe52",
+      "requiresSubstrate": false
     },
     {
       "id": "FnMacBypass",
@@ -18,7 +19,8 @@
       "description":  "Helps Fortnite download game assets and load into matches on Mac.",
       "kind": "dylib",
       "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacBypass/FnMacBypass-V44.10.2.zip",
-      "sha256": "b7c769f415edc83486abaf041f691ba7718b5d56af3e97d3d057c3fca43fe577"
+      "sha256": "b7c769f415edc83486abaf041f691ba7718b5d56af3e97d3d057c3fca43fe577",
+      "requiresSubstrate": false
     },
     {
       "id": "FnMacKBM",
@@ -28,7 +30,8 @@
       "description":  "Adds native KBM functionality to Fortnite.",
       "kind": "both",
       "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacKBM/FnMacKBM.zip",
-      "sha256": "22628692693b2b9ef694ec07f429baf074a6a7ed50fefcbd5199b317394e692a"
+      "sha256": "22628692693b2b9ef694ec07f429baf074a6a7ed50fefcbd5199b317394e692a",
+      "requiresSubstrate": true
     }
   ]
 }
