@@ -25,12 +25,23 @@
     {
       "id": "FnMacKBM",
       "name": "FnMac Native KBM",
-      "version": "5.0.1",
+      "version": "6.0.0",
 	  "authors": ["Ammar", "Isacucho"],
       "description":  "Adds native KBM functionality to Fortnite.",
       "kind": "both",
       "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacKBM/FnMacKBM.zip",
       "sha256": "595a7dd2b8d2b9b585aa9231a3595d1db99e7be00ed1e759b9fd078410db9e35",
+      "requiresSubstrate": true
+    },
+    {
+      "id": "FnMacTweak",
+      "name": "FnMacTweak",
+      "version": "5.0.0",
+	  "authors": ["rt2746", "Inventor", "Isacucho"],
+      "description":  "Simulates a controller to provide reliable KBM support without touching the binary.",
+      "kind": "dylib",
+      "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacTweak/FnMacTweak.zip",
+      "sha256": "62c2f21f6eb8d2d1976a405511c5dd13aade74ad234179f59dfbf8b2921deca2",
       "requiresSubstrate": true
     }
   ]
