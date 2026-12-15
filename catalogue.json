@@ -25,12 +25,12 @@
     {
       "id": "FnMacKBM",
       "name": "FnMac Native KBM",
-      "version": "5.0.0",
+      "version": "5.0.1",
 	  "authors": ["Ammar", "Isacucho"],
       "description":  "Adds native KBM functionality to Fortnite.",
       "kind": "both",
       "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacKBM/FnMacKBM.zip",
-      "sha256": "22628692693b2b9ef694ec07f429baf074a6a7ed50fefcbd5199b317394e692a",
+      "sha256": "595a7dd2b8d2b9b585aa9231a3595d1db99e7be00ed1e759b9fd078410db9e35",
       "requiresSubstrate": true
     }
   ]
