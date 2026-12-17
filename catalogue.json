@@ -30,7 +30,7 @@
       "description":  "Adds native KBM functionality to Fortnite.",
       "kind": "both",
       "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacKBM/FnMacKBM.zip",
-      "sha256": "f34c865e7166e3be71cb064a3d6ddca7d0e7880603debf31eb2acc37e4b1d338",
+      "sha256": "881a672f1fb3349e778e962f724d283ee5e18d45b0c6d41c4f9d0a8c7052c8ca",
       "requiresSubstrate": true
     },
     {
