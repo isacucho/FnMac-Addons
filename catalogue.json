@@ -14,12 +14,12 @@
     {
       "id": "FnMacBypass",
       "name": "FnMac Bypass",
-      "version": "44.14.3",
+      "version": "44.15.0",
 	  "authors": ["AlexGRDev"],
       "description":  "Helps Fortnite download game assets and load into matches on Mac.",
       "kind": "dylib",
       "downloadURL": "https://github.com/isacucho/FnMac-Addons/raw/refs/heads/main/FnMacBypass/FnMacBypass.zip",
-      "sha256": "90b0428a66f8f090411f74923848ecca9e3836366c695de9f6a64e433a98d3c5",
+      "sha256": "6e5678316920284f64cc4709bd86b36f3f85655f34cc0d3f785bdc35488bc00f",
       "requiresSubstrate": false
     },
     {
